@@ -1,0 +1,56 @@
+# ======================
+# Secrets / API keys
+# ======================
+.env
+.env.*
+!.env.example
+
+
+# ======================
+# Python virtual environments
+# ======================
+.venv/
+venv/
+env/
+
+
+# ======================
+# Python cache files
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+
+# ======================
+# Agent generated workspace
+# ======================
+workspace/
+
+
+# ======================
+# Local database / memory files
+# ======================
+*.db
+*.sqlite
+*.sqlite3
+agent_memory*
+
+
+# ======================
+# Logs
+# ======================
+*.log
+
+
+# ======================
+# OS / editor junk
+# ======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
